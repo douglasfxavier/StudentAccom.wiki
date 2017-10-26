@@ -1,1 +1,1 @@
-![Class Diagram of the application StudentAccom](https://photos.app.goo.gl/vaqJmZuAz0ICV6vB3)
+ 
