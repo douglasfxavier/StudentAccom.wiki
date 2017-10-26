@@ -1,1 +1,1 @@
-![Class Diagram of the application StudentAccom](https://www.dropbox.com/s/ppi6a24tp9u624u/Class%20Diagram.png)
+![Class Diagram of the application StudentAccom](https://upload.wikimedia.org/wikipedia/en/thumb/8/80/Wikipedia-logo-v2.svg/1200px-Wikipedia-logo-v2.svg.png)
