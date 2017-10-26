@@ -1,1 +1,1 @@
- ![Class diagrama of the application StudentAccom](https://ibb.co/ezNdO6)
+ ![Class diagram of the application StudentAccom](https://image.ibb.co/ebDk36/Class_Diagram.png)
