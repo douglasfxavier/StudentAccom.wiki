@@ -1,0 +1,1 @@
+![Class Diagram of the application StudentAccom](https://www.dropbox.com/s/97ue6bdnw5bw5iu/Class%20Diagram.png?dl=0)
